@@ -16,7 +16,10 @@ Welcome to the Sever-X-iOS-Seminar wiki!
 3. 추천상품 조회
    * `/item/recommend`
 
-4. 장바구니 count 조회
+4. ID에 해당하는 ITEM 조회
+   * `/item/:id`
+
+5. 장바구니 count 조회
    * `/item/basket/count`
 
 ***
